@@ -2,7 +2,7 @@
 
 Example page can be seen on my coding tumblr, here: https://daxcodes.tumblr.com/
 
-### **Known issues: **
+### **Known issues:**
 * Title/Avatar Overlap
 * Ask Page Display Issues
 
